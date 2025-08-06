@@ -1,0 +1,201 @@
+Order ID,Order Date,Region,Product Category,Product Name,Quantity Sold,Unit Price,Total Sales,Customer Age,Payment Mode
+1001,2023-05-19,South,Furniture,Desk,9,286,2574,41,Credit Card
+1002,2023-10-24,North,Groceries,Bread,8,1631,13048,46,Cash
+1003,2023-01-21,South,Clothing,Jeans,5,3991,19955,26,Cash
+1004,2023-10-05,East,Electronics,Smartphone,8,5696,45568,46,Credit Card
+1005,2023-10-04,North,Furniture,Office Chair,6,4082,24492,18,UPI
+1006,2023-02-03,East,Clothing,Sneakers,8,1014,8112,56,Cash
+1007,2023-12-23,North,Furniture,Office Chair,10,3551,35510,58,Cash
+1008,2023-11-12,North,Furniture,Desk,8,4627,37016,23,UPI
+1009,2023-10-25,South,Furniture,Bookshelf,6,2154,12924,40,Credit Card
+1010,2023-08-26,East,Clothing,T-Shirt,8,1418,11344,43,Cash
+1011,2023-12-20,East,Groceries,Rice,8,3569,28552,56,Debit Card
+1012,2023-10-02,South,Clothing,Jeans,10,2214,22140,48,UPI
+1013,2023-06-30,North,Electronics,Headphones,3,45343,136029,64,Cash
+1014,2023-11-16,West,Furniture,Office Chair,6,4147,24882,42,UPI
+1015,2023-07-20,South,Electronics,Monitor,6,56797,340782,65,Debit Card
+1016,2023-02-16,South,Electronics,Headphones,8,31632,253056,62,Debit Card
+1017,2023-08-10,East,Clothing,Jeans,8,1800,14400,24,Credit Card
+1018,2023-06-29,West,Furniture,Desk,2,1264,2528,52,UPI
+1019,2023-01-10,West,Electronics,Monitor,4,34964,139856,53,Debit Card
+1020,2023-03-05,South,Furniture,Bookshelf,3,4394,13182,40,UPI
+1021,2023-01-11,West,Furniture,Office Chair,9,802,7218,47,Cash
+1022,2023-03-29,West,Clothing,Jeans,10,2138,21380,58,Cash
+1023,2023-10-28,West,Clothing,Sneakers,4,1612,6448,34,Credit Card
+1024,2023-01-04,West,Electronics,Headphones,6,49678,298068,57,UPI
+1025,2023-05-03,South,Electronics,Headphones,9,43978,395802,58,Debit Card
+1026,2023-10-30,West,Electronics,Smartphone,4,55213,220852,58,Debit Card
+1027,2023-07-20,West,Furniture,Cabinet,1,3047,3047,60,Cash
+1028,2023-07-20,South,Clothing,Jeans,10,4010,40100,24,Credit Card
+1029,2023-10-31,South,Furniture,Cabinet,6,2365,14190,28,Cash
+1030,2023-09-13,East,Electronics,Monitor,8,36293,290344,55,UPI
+1031,2023-10-07,North,Groceries,Bread,2,4593,9186,62,UPI
+1032,2023-10-14,West,Furniture,Cabinet,7,2965,20755,53,Credit Card
+1033,2023-09-03,West,Furniture,Bookshelf,6,1078,6468,36,Debit Card
+1034,2023-10-19,North,Groceries,Bread,7,2819,19733,58,UPI
+1035,2023-04-16,North,Clothing,T-Shirt,7,4521,31647,32,UPI
+1036,2023-10-13,North,Electronics,Smartphone,3,2416,7248,26,Cash
+1037,2023-05-22,East,Furniture,Office Chair,7,645,4515,46,Debit Card
+1038,2023-04-22,West,Clothing,Sneakers,10,2110,21100,33,UPI
+1039,2023-09-04,South,Clothing,Jeans,5,1328,6640,56,Cash
+1040,2023-02-25,North,Groceries,Eggs,10,2548,25480,58,UPI
+1041,2023-05-18,West,Furniture,Bookshelf,8,180,1440,63,Debit Card
+1042,2023-09-20,East,Electronics,Smartphone,4,39230,156920,45,Cash
+1043,2023-11-27,East,Clothing,T-Shirt,5,2361,11805,38,UPI
+1044,2023-07-23,West,Furniture,Bookshelf,10,4528,45280,30,Cash
+1045,2023-04-15,West,Electronics,Smartphone,10,32231,322310,65,Debit Card
+1046,2023-04-27,East,Electronics,Smartphone,2,45417,90834,40,UPI
+1047,2023-09-29,North,Furniture,Cabinet,6,3339,20034,19,UPI
+1048,2023-07-22,East,Furniture,Office Chair,2,4400,8800,43,Cash
+1049,2023-01-23,West,Clothing,Jacket,1,4186,4186,42,Credit Card
+1050,2023-12-23,East,Clothing,Jeans,8,2531,20248,20,Debit Card
+1051,2023-07-27,West,Electronics,Monitor,8,21632,173056,62,Credit Card
+1052,2023-05-09,West,Furniture,Cabinet,10,640,6400,38,Debit Card
+1053,2023-03-10,North,Furniture,Cabinet,7,957,6699,33,Cash
+1054,2023-09-26,South,Clothing,Jacket,3,4307,12921,20,UPI
+1055,2023-07-30,South,Electronics,Laptop,8,47844,382752,35,Credit Card
+1056,2023-02-24,East,Electronics,Laptop,2,6945,13890,53,Debit Card
+1057,2023-10-19,South,Furniture,Office Chair,10,1521,15210,24,Cash
+1058,2023-10-07,North,Groceries,Bread,2,931,1862,37,UPI
+1059,2023-05-15,East,Groceries,Rice,2,2571,5142,57,Cash
+1060,2023-11-28,South,Electronics,Headphones,1,8438,8438,64,UPI
+1061,2023-05-22,East,Furniture,Cabinet,9,4316,38844,55,Debit Card
+1062,2023-12-12,East,Electronics,Headphones,10,41291,412910,38,Credit Card
+1063,2023-09-20,South,Clothing,Jacket,1,1405,1405,27,Debit Card
+1064,2023-10-21,West,Groceries,Eggs,5,1878,9390,25,UPI
+1065,2023-03-03,North,Groceries,Bread,2,1545,3090,60,Debit Card
+1066,2023-11-14,South,Groceries,Bread,2,147,294,61,UPI
+1067,2023-04-25,West,Clothing,Sneakers,7,2438,17066,19,Cash
+1068,2023-07-31,West,Groceries,Eggs,8,1157,9256,20,Credit Card
+1069,2023-06-23,South,Electronics,Monitor,9,43814,394326,19,Debit Card
+1070,2023-01-20,West,Clothing,Jeans,8,3775,30200,55,Debit Card
+1071,2023-09-26,West,Clothing,Jacket,7,3751,26257,54,UPI
+1072,2023-06-15,West,Clothing,Sneakers,9,4905,44145,33,UPI
+1073,2023-05-01,South,Furniture,Bookshelf,1,2171,2171,26,UPI
+1074,2023-04-24,South,Groceries,Eggs,9,3105,27945,42,Debit Card
+1075,2023-09-08,East,Electronics,Smartphone,4,48926,195704,30,Cash
+1076,2023-02-16,East,Furniture,Cabinet,9,3802,34218,55,UPI
+1077,2023-10-09,East,Clothing,Jeans,7,4548,31836,54,Credit Card
+1078,2023-11-27,South,Clothing,Jeans,4,547,2188,25,Debit Card
+1079,2023-05-24,North,Groceries,Rice,1,1383,1383,20,Credit Card
+1080,2023-02-10,South,Electronics,Headphones,7,14469,101283,23,Debit Card
+1081,2023-04-09,East,Clothing,T-Shirt,6,3637,21822,44,Debit Card
+1082,2023-05-25,South,Furniture,Bookshelf,2,1042,2084,48,Credit Card
+1083,2023-04-16,East,Electronics,Headphones,4,17883,71532,38,Debit Card
+1084,2023-02-27,West,Groceries,Milk,1,3007,3007,26,Cash
+1085,2023-04-10,West,Clothing,T-Shirt,3,4270,12810,56,UPI
+1086,2023-10-18,North,Furniture,Office Chair,10,4307,43070,26,Cash
+1087,2023-05-06,South,Clothing,T-Shirt,4,2495,9980,27,Debit Card
+1088,2023-07-13,South,Groceries,Milk,2,209,418,37,Credit Card
+1089,2023-03-04,East,Electronics,Smartphone,2,71,142,46,Debit Card
+1090,2023-08-16,West,Clothing,Jeans,7,963,6741,28,UPI
+1091,2023-06-04,West,Clothing,Jacket,3,2904,8712,37,UPI
+1092,2023-12-22,South,Groceries,Eggs,3,3029,9087,23,Credit Card
+1093,2023-02-25,South,Electronics,Headphones,3,39917,119751,31,UPI
+1094,2023-01-07,North,Electronics,Smartphone,10,8699,86990,30,UPI
+1095,2023-04-01,East,Electronics,Laptop,8,3035,24280,53,Credit Card
+1096,2023-09-30,North,Electronics,Headphones,7,48611,340277,55,Credit Card
+1097,2023-12-10,East,Electronics,Monitor,9,26896,242064,33,Cash
+1098,2023-06-28,East,Clothing,Jeans,3,70,210,18,Credit Card
+1099,2023-10-01,West,Groceries,Eggs,7,784,5488,49,Cash
+1100,2023-08-08,West,Electronics,Monitor,9,30139,271251,35,Cash
+1101,2023-03-16,East,Furniture,Cabinet,9,1086,9774,61,Credit Card
+1102,2023-03-20,East,Electronics,Laptop,2,39654,79308,19,Debit Card
+1103,2023-06-04,West,Groceries,Eggs,5,4927,24635,18,UPI
+1104,2023-08-13,North,Furniture,Office Chair,8,4840,38720,47,UPI
+1105,2023-03-12,South,Clothing,Jeans,5,4221,21105,56,Debit Card
+1106,2023-12-05,North,Clothing,Jacket,9,4791,43119,50,Debit Card
+1107,2023-09-22,East,Electronics,Laptop,7,2816,19712,24,UPI
+1108,2023-10-10,West,Furniture,Desk,1,1059,1059,33,Debit Card
+1109,2023-01-14,South,Electronics,Monitor,7,32597,228179,36,UPI
+1110,2023-08-02,East,Clothing,Jeans,3,298,894,64,Debit Card
+1111,2023-01-12,West,Groceries,Eggs,5,2260,11300,41,UPI
+1112,2023-07-10,East,Furniture,Desk,10,1930,19300,63,Debit Card
+1113,2023-12-18,West,Electronics,Laptop,7,14621,102347,28,Cash
+1114,2023-08-27,West,Furniture,Desk,1,2175,2175,21,Cash
+1115,2023-01-23,East,Clothing,T-Shirt,5,193,965,24,UPI
+1116,2023-08-23,North,Clothing,Sneakers,2,3890,7780,54,Debit Card
+1117,2023-08-20,East,Furniture,Office Chair,5,2449,12245,20,Cash
+1118,2023-03-06,North,Furniture,Office Chair,4,131,524,63,Cash
+1119,2023-11-22,South,Electronics,Headphones,3,27137,81411,59,Debit Card
+1120,2023-12-10,East,Clothing,T-Shirt,3,2860,8580,58,Debit Card
+1121,2023-04-08,West,Clothing,T-Shirt,10,2109,21090,22,Debit Card
+1122,2023-06-11,South,Groceries,Bread,7,4987,34909,33,Credit Card
+1123,2023-11-24,East,Furniture,Bookshelf,2,1233,2466,40,Cash
+1124,2023-05-24,South,Furniture,Desk,5,2330,11650,53,Debit Card
+1125,2023-10-08,North,Groceries,Milk,9,2680,24120,42,Debit Card
+1126,2023-05-03,South,Furniture,Desk,7,581,4067,24,UPI
+1127,2023-05-25,West,Furniture,Office Chair,3,2613,7839,27,UPI
+1128,2023-09-26,East,Electronics,Laptop,2,6720,13440,36,Cash
+1129,2023-09-29,West,Clothing,T-Shirt,6,2369,14214,28,Credit Card
+1130,2023-03-18,North,Clothing,Jeans,4,571,2284,33,Cash
+1131,2023-09-08,South,Furniture,Desk,2,4351,8702,42,UPI
+1132,2023-02-20,South,Clothing,Jacket,10,1961,19610,37,UPI
+1133,2023-03-06,South,Furniture,Bookshelf,8,2967,23736,19,Cash
+1134,2023-08-04,East,Groceries,Milk,10,1744,17440,26,UPI
+1135,2023-04-10,North,Furniture,Office Chair,6,230,1380,37,Debit Card
+1136,2023-03-02,South,Groceries,Rice,10,4583,45830,65,Debit Card
+1137,2023-01-20,North,Electronics,Laptop,9,52336,471024,20,Cash
+1138,2023-08-25,South,Clothing,Jacket,7,692,4844,63,UPI
+1139,2023-05-26,East,Furniture,Office Chair,8,1593,12744,41,UPI
+1140,2023-04-09,North,Groceries,Milk,2,1241,2482,59,Debit Card
+1141,2023-11-01,East,Groceries,Bread,2,230,460,25,Debit Card
+1142,2023-09-03,West,Groceries,Eggs,8,4761,38088,40,Credit Card
+1143,2023-03-15,East,Furniture,Bookshelf,8,3598,28784,29,UPI
+1144,2023-01-07,West,Electronics,Headphones,8,8556,68448,43,Credit Card
+1145,2023-05-10,West,Furniture,Cabinet,5,4086,20430,34,Credit Card
+1146,2023-01-08,East,Clothing,Jacket,4,4566,18264,47,Credit Card
+1147,2023-11-25,North,Clothing,Jeans,8,1193,9544,63,Debit Card
+1148,2023-08-21,West,Groceries,Eggs,7,1074,7518,18,Credit Card
+1149,2023-10-16,South,Clothing,T-Shirt,5,688,3440,38,Credit Card
+1150,2023-06-30,East,Clothing,Sneakers,10,1185,11850,26,Credit Card
+1151,2023-11-29,West,Clothing,Jeans,7,2083,14581,62,UPI
+1152,2023-08-11,West,Groceries,Bread,10,3068,30680,42,Credit Card
+1153,2023-12-19,North,Clothing,Jacket,4,3189,12756,29,Debit Card
+1154,2023-11-30,South,Groceries,Eggs,9,2592,23328,48,Debit Card
+1155,2023-01-16,East,Electronics,Monitor,4,19329,77316,34,Debit Card
+1156,2023-09-28,East,Furniture,Office Chair,1,979,979,58,Cash
+1157,2023-03-13,East,Electronics,Laptop,3,34580,103740,62,UPI
+1158,2023-09-24,West,Clothing,Sneakers,2,4858,9716,49,Cash
+1159,2023-12-18,East,Clothing,Sneakers,10,4190,41900,52,UPI
+1160,2023-12-27,West,Clothing,T-Shirt,1,3135,3135,39,UPI
+1161,2023-09-12,South,Groceries,Bread,3,4953,14859,64,Debit Card
+1162,2023-09-01,South,Groceries,Eggs,3,2666,7998,24,Debit Card
+1163,2023-06-12,East,Groceries,Milk,8,1318,10544,54,UPI
+1164,2023-02-27,West,Groceries,Bread,6,2839,17034,64,UPI
+1165,2023-04-18,West,Groceries,Milk,10,2194,21940,55,Cash
+1166,2023-03-14,South,Groceries,Milk,2,3785,7570,36,Cash
+1167,2023-01-25,East,Groceries,Rice,10,2963,29630,50,Debit Card
+1168,2023-11-17,South,Furniture,Cabinet,2,4152,8304,23,Cash
+1169,2023-07-05,East,Groceries,Bread,3,1235,3705,18,Credit Card
+1170,2023-01-13,South,Furniture,Cabinet,9,4979,44811,25,Credit Card
+1171,2023-03-07,East,Furniture,Office Chair,5,3490,17450,30,Credit Card
+1172,2023-12-20,South,Furniture,Bookshelf,6,1945,11670,26,Cash
+1173,2023-07-21,North,Groceries,Bread,2,3212,6424,34,Debit Card
+1174,2023-11-02,South,Groceries,Rice,8,1942,15536,41,Credit Card
+1175,2023-11-06,North,Electronics,Laptop,8,16323,130584,41,Cash
+1176,2023-01-13,East,Clothing,Jacket,10,4634,46340,65,Cash
+1177,2023-01-15,West,Furniture,Bookshelf,10,1532,15320,23,Debit Card
+1178,2023-05-05,North,Groceries,Eggs,5,2009,10045,42,Cash
+1179,2023-04-11,North,Groceries,Rice,4,1010,4040,65,UPI
+1180,2023-03-26,South,Groceries,Bread,7,2099,14693,26,Debit Card
+1181,2023-11-22,West,Furniture,Cabinet,9,1425,12825,26,Credit Card
+1182,2023-07-16,South,Groceries,Bread,2,1723,3446,30,Credit Card
+1183,2023-12-11,South,Groceries,Rice,3,3702,11106,64,Credit Card
+1184,2023-01-04,West,Clothing,Jeans,10,4241,42410,35,Cash
+1185,2023-06-21,West,Clothing,T-Shirt,10,1430,14300,25,Debit Card
+1186,2023-10-27,East,Clothing,Jeans,3,2857,8571,34,Credit Card
+1187,2023-08-12,East,Clothing,Jacket,7,4322,30254,34,Debit Card
+1188,2023-04-16,West,Clothing,Sneakers,1,4597,4597,35,Debit Card
+1189,2023-12-22,South,Furniture,Bookshelf,7,970,6790,50,Debit Card
+1190,2023-10-26,East,Groceries,Eggs,2,4021,8042,40,Cash
+1191,2023-01-22,South,Electronics,Smartphone,10,57063,570630,51,Debit Card
+1192,2023-05-04,West,Electronics,Monitor,7,10017,70119,44,UPI
+1193,2023-07-28,South,Groceries,Rice,7,1720,12040,40,Credit Card
+1194,2023-05-06,East,Groceries,Rice,5,3977,19885,56,UPI
+1195,2023-03-20,West,Electronics,Headphones,3,46641,139923,57,UPI
+1196,2023-04-26,East,Groceries,Bread,7,4865,34055,18,Cash
+1197,2023-11-25,North,Electronics,Laptop,4,56263,225052,43,Credit Card
+1198,2023-11-09,East,Electronics,Monitor,4,19538,78152,60,UPI
+1199,2023-11-13,West,Groceries,Eggs,5,3950,19750,27,Credit Card
+1200,2023-05-10,South,Clothing,Sneakers,3,2744,8232,48,Cash
